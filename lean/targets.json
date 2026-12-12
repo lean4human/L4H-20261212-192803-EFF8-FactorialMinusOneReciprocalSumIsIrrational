@@ -31,8 +31,8 @@
         "locator": "Journal of Mathematical Sciences 10 (1975), p. 2, after equation (5), sentence beginning “I find it frustrating”.",
         "path": "README.md",
         "prior_credit": "Paul Erdős posed the question. Desmond Weisenberg observed a double-series expression, and the Formal Conjectures authors recorded the exact irrationality target and formalized the iterated geometric-series identity.",
-        "revision": "01d62530b958ea964263a89f36478a64582a64a8",
-        "sha256": "09fc9be077f99e445b5716ce09d77674df3c90f9f24f733da24df38a76ebedc4"
+        "revision": "bb04246ab02ac3dbbbe24e5297a4f1cb77c00c7f",
+        "sha256": "3bfc48c6741bcdb5ac44df62f575442436d95b9271bd6383263446bb9d477e11"
       },
       "state": "preparing",
       "target_digest": "e6076fb7895a8e268c406ced0176c275dc5f21e9499d4a9a3b7fb0dc48faa73d"
