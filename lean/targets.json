@@ -24,6 +24,30 @@
           "value": "形式化命题固定从二开始的实数级数。证明或否证该命题即可完整回答埃尔德什第 68 题。"
         }
       },
+      "review": {
+        "boundary_cases": "最小指标为二，分母和首项都为一。一九六八年印本第 223 页把下界印作一，导致首项分母为零。一九七五年与一九八八年的精确陈述将起点写为二。",
+        "correspondence": {
+          "conclusion": "冻结命题断言这个实数和为无理数。否证即给出它为有理数的答案。",
+          "correspondence": "自然数指标从零起。加二后与从二开始的整数指标一一对应。冻结陈述和上游第 68 题的 Lean 陈述使用相同的重编号，并求同一个实数总和。",
+          "definitions": "先取自然数的阶乘，将其转为实数，再减去一并取倒数。实数无穷和由这些倒数构成。",
+          "hypotheses": "原问只固定求和起点和实数取值。题面中的指标是求和的内部变量。",
+          "reviewer": "site-review-S2HOHPXlm8FaZm58gI84DyKQ3L63N2O586uS-rG9jYk",
+          "scope": "审核覆盖一九七五年原问的完整真假判定。与一九八八年同段的指数级数以及带整数平移参数的较强猜想分别对应不同的数学命题。",
+          "source_statement": "埃尔德什在一九七五年论文第 2 页公式（5）后询问，从二开始的阶乘减一倒数和是否为无理数。一九八八年书章第 102 页将同一问题列作该句的第二个级数。"
+        },
+        "dependencies": "目标使用 Mathlib 中的自然数阶乘、实数运算、无穷和及无理性谓词。上游声明提供对照，几何级数恒等式提供等价表示。冻结 Lean 的检查由服务端执行。",
+        "domains": "原文对所有从二开始的整数逐项求和。Lean 在自然数上重编号，分子、分母和总和都取实数。",
+        "evidence": {
+          "audit_sha256": "268f137a9b171b69c6715afbfe4d874111468806b9887b181fa25a9010576479",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7dc03ba99c367f995015bf5896ebdd675b5aaff986530830e12d741455536f43"
+        },
+        "nonvacuity": "每项都为正，分母处处有定义。每项至多是相应阶乘倒数的两倍，所以实数级数收敛，且总和严格大于一。",
+        "preparer": "site-publication-bb04246ab02ac3dbbbe24e5297a4f1cb77c00c7f",
+        "reviewer": "site-review-S2HOHPXlm8FaZm58gI84DyKQ3L63N2O586uS-rG9jYk",
+        "source_sha256": "3bfc48c6741bcdb5ac44df62f575442436d95b9271bd6383263446bb9d477e11",
+        "target_digest": "e6076fb7895a8e268c406ced0176c275dc5f21e9499d4a9a3b7fb0dc48faa73d"
+      },
       "source": {
         "authors": [
           "Paul Erdős"
@@ -34,7 +58,7 @@
         "revision": "bb04246ab02ac3dbbbe24e5297a4f1cb77c00c7f",
         "sha256": "3bfc48c6741bcdb5ac44df62f575442436d95b9271bd6383263446bb9d477e11"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "e6076fb7895a8e268c406ced0176c275dc5f21e9499d4a9a3b7fb0dc48faa73d"
     }
   }
