@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Lean 的零对应二，一对应三。原文的首两项分别为一和五分之一。一九六八年印本额外列入分母为零的首项。",
+      "clause": "index-range",
+      "conclusion": "重编号保留项的先后顺序和全部有限部分和，因此保留极限。",
+      "definitions": "对原文的每个指标，减二得到唯一的 Lean 自然数指标。",
+      "dependencies": "这一对应只使用自然数加二和整数下界。一九七五年与一九八八年的原页共同确认起点。",
+      "hypotheses": "下界属于求和范围。命题整体没有游离指标或额外假设。",
+      "nonvacuity": "自然数指标域包含首项和此后的无穷多项。每个对应的阶乘至少为二。",
+      "quantifiers": "求和逐一覆盖从二开始的每一个整数。Lean 的自然数从零开始，加二给出这个指标集合的一一对应。",
+      "scope_and_credit": "一九六八年版保留为历史出处。一九七五年版提供冻结命题的确切求和边界。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "首项分母为一。冻结索引直接排除了阶乘等于一所带来的零分母。",
+      "clause": "reciprocal",
+      "conclusion": "Lean 与原页对同一指标给出的实数项相等。",
+      "definitions": "先计算指标的自然数阶乘，再将它转换为实数。以该实数减去一作为分母，以实数一作为分子。",
+      "dependencies": "冻结写法与上游第 68 题中实数分母的类型标注一致。",
+      "hypotheses": "由指标至少为二可知阶乘至少为二，因而分母至少为一。",
+      "nonvacuity": "每项分母都严格为正，因此倒数在通常实数算术中有定义。",
+      "quantifiers": "每个符合下界的指标贡献一个倒数。",
+      "scope_and_credit": "该倒数是埃尔德什原问里的固定项。它也是将阶乘分母的整数平移取为负一所得的项。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "这个无穷和包含值为一的首项，也包含此后所有正项。",
+      "clause": "real-sum",
+      "conclusion": "冻结稿与 Lean 指向同一个实数总和。",
+      "definitions": "冻结式将实数项取无穷和。在本题的收敛条件下，这个和等于部分和的实数极限。",
+      "dependencies": "Mathlib 的实数无穷和用于表达收敛和。双重级数表示来自对每个阶乘倒数取其从一次方起的几何级数。各项非负，因而可以交换两重求和。",
+      "hypotheses": "指标至少为二时，阶乘减一至少为阶乘的一半。各项于是由相应阶乘倒数的两倍控制。",
+      "nonvacuity": "阶乘倒数级数收敛，因此比较判别法给出所审级数收敛。首项与后续正项使总和严格大于一。",
+      "quantifiers": "无穷和读取整个自然数索引族。每个原文指标恰好出现一次。",
+      "scope_and_credit": "Erdős Problems 第 68 题记载魏森伯格的双重级数观察。上游形式化了逐个阶乘求几何级数的恒等式。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "一九八八年同句的第一个级数从一开始，分母是二的指标次幂减三。它的首项为负一，分母始终非零。原页所记博尔温的无理性结果针对指数分母，并涵盖平移为负三的情形。",
+      "clause": "irrationality",
+      "conclusion": "证明冻结命题回答无理。否证冻结命题回答有理。在经典实数算术下这覆盖原问的两种答案。",
+      "definitions": "Lean 的无理性谓词断言该实数无法表示成一个有理数值。",
+      "dependencies": "第 68 题的上游声明给出相同的命题，所附几何级数恒等式给出同一数值的表达。二零二五年第四版明确称该无理性问题仍开放。",
+      "hypotheses": "一九七五年原句只给出这个确定的级数。收敛可由各项本身推出。",
+      "nonvacuity": "收敛性保证无理性谓词作用于原文的实数和。这个结论不依赖未定义的项。",
+      "quantifiers": "这是对一个固定实数的真假问题。无理性排除每一个有理数的实数像。",
+      "scope_and_credit": "一九八八年还提出把整数加到阶乘或二的幂上，并预期超越性。固定平移的分母遇零时，通常实数级数须从无零分母的尾部开始，或明确略去这些项。改变有限个有定义的有理项保留有理性和超越性。指数分母在平移为零时给出有理的几何和，所以原页的任意整数措辞需要限定。所审目标固定阶乘平移为负一，并询问无理性。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "中文公式第一项对应指标二，值为一。中英文公式都保留了分母的减一。",
+      "clause": "chinese-statement",
+      "conclusion": "中文询问这个实数是否为无理数，与冻结命题的结论一致。",
+      "definitions": "中文公式的分子为一，分母是阶乘减一，外层运算是无穷求和。",
+      "dependencies": "已用指定的 KaTeX 渲染核对中英文题面和假设中的公式。译文和 Lean 共用一九七五年原问的求和边界。",
+      "hypotheses": "中文题面明确所问的是实数。中文假设和英文假设给出相同的定义域和下界。",
+      "nonvacuity": "中英文公式的实数项可用同一个收敛的阶乘倒数级数控制。",
+      "quantifiers": "中文题面从二开始逐项求和。中文假设说明指标取整数。",
+      "scope_and_credit": "中英文均提问埃尔德什的固定阶乘级数。双重和与参数推广提供背景。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7dc03ba99c367f995015bf5896ebdd675b5aaff986530830e12d741455536f43",
+  "repository": "lean4human/L4H-20261212-192803-EFF8-FactorialMinusOneReciprocalSumIsIrrational",
+  "reviewer_operation": "site-review-S2HOHPXlm8FaZm58gI84DyKQ3L63N2O586uS-rG9jYk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "一九七五年《Journal of Mathematical Sciences》第 10 卷第 2 页在公式（5）后把这个级数列作未解问题。扫描页明确从二开始，分子为一，分母为阶乘减一。一九六八年《The Mathematics Student》第 36 卷第 223 页的同类提问把下界印作一，首项在通常实数除法下未定义。一九八八年书章第 102 页的第二个级数明确从二开始，与一九七五年版相同。冻结目标逐项对应这个收敛实数级数。证明或否证该命题分别回答无理或有理，覆盖原问的全部内容。Kovač 和 Tao 在二零二五年七月十四日的第四版第 2.1.3 节末段把同一个级数明确列为开放问题，支持本修订登记的有日期开放状态。",
+  "source_digest": "3bfc48c6741bcdb5ac44df62f575442436d95b9271bd6383263446bb9d477e11",
+  "target_id": "proposition"
+}
