@@ -1,3 +1,19 @@
+# Erdős’s irrationality question for the sum of reciprocals of factorials minus one
+
+## Original statement
+
+Is the real number $$\sum_{n=2}^{\infty}\frac{1}{n!-1}$$ irrational?
+
+## Source or original work
+
+Paul Erdős, Some problems and results on the irrationality of the sum of infinite series, Journal of Mathematical Sciences 10 (1975), p. 2.
+
+## Definitions and assumptions
+
+The index $n$ ranges over the integers with $n\ge 2$. The series is taken in $\mathbb{R}$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
